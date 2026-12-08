@@ -1,0 +1,37 @@
+SO C2 — ENTRENADOR PARA IPHONE
+================================
+
+Contenido
+---------
+index.html             aplicación y banco de 134 preguntas (sin dependencias)
+manifest.webmanifest   configuración para añadir a la pantalla de inicio
+sw.js                  caché para uso sin internet después de primera apertura
+icon-*.png             iconos para pantalla de inicio
+
+Publicar para usar como aplicación en iPhone
+--------------------------------------------
+1. Sube TODOS los archivos de esta carpeta a un sitio estático con HTTPS,
+   por ejemplo a un repositorio GitHub con GitHub Pages o Cloudflare Pages.
+   Mantén index.html, sw.js, manifest.webmanifest e iconos en la misma carpeta.
+2. En el iPhone, abre la dirección publicada usando Safari.
+3. Toca Compartir > Añadir a pantalla de inicio > Añadir.
+4. Abre el icono "SO C2" desde la pantalla de inicio.
+5. Visita la app una vez con conexión. Luego debe poder abrirse sin internet
+   gracias al service worker (la disponibilidad offline depende de Safari).
+
+También puedes usar solo index.html: tiene todas las preguntas, estilos y
+código dentro de un único archivo y no necesita conexión externa. No obstante,
+la apertura local de HTML y el guardado del progreso en iOS puede variar;
+para un uso fiable y guardar avances se recomienda publicarlo por HTTPS.
+
+Funciones
+---------
+- 134 preguntas con explicaciones, cuatro unidades y práctica mixta equilibrada.
+- Rondas de 5, 10, 20 o 30 preguntas.
+- Modo aprender: respuesta y desarrollo inmediato.
+- Modo simulacro: resultado y revisión al final.
+- Pistas, preguntas guardadas, repaso de errores, progreso guardado.
+- Interfaz oscura, botones táctiles y guía rápida integrada.
+
+Origen: temario anunciado para el Certamen 2 (2026) y estilo de la pauta de
+Cecilia Hernández (2023). Son preguntas de práctica originales, no oficiales.
